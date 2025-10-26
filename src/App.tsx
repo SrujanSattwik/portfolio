@@ -63,12 +63,6 @@ const ServicesSection = React.lazy(() =>
     default: module.default,
   }))
 );
-// AboutCompanySection removed as requested
-const ProcessSection = React.lazy(() =>
-  import("@/Components/Sections/ProcessSection").then((module) => ({
-    default: module.default,
-  }))
-);
 const BusinessInfo = React.lazy(() =>
   import("@/Components/Business").then((module) => ({
     default: module.BusinessInfo,
@@ -134,15 +128,6 @@ function App() {
           fallback={<LoadingSpinner size="lg" className="min-h-[200px]" />}
         >
           <AnimatedBeamDemo />
-        </Suspense>
-
-        {/* About Company Section - Removed as requested */}
-
-        {/* Process Section */}
-        <Suspense
-          fallback={<LoadingSpinner size="lg" className="min-h-[400px]" />}
-        >
-          <ProcessSection />
         </Suspense>
 
         {/* Projects Section */}
